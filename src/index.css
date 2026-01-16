@@ -1,0 +1,32 @@
+:root {
+    --PageBackgroundColor: #FAF8EF;
+    --BoardBackgroundColor: #9C8A7C;
+    --EmptyTileBackgroundColor: #B9A99D;
+
+    --DescriptionTextColor: #8C7472;
+    --ScoreBoardTitleTextColor: #C5B6AC;
+    --ScoreBoardPointTextColor: #FBFFFF;
+
+    --TwoTileBackgroundColor: #EEE4DA;
+    --TwoTileTextColor: #756452;
+
+    --FourTileBackgroundColor: #EEE1C9;
+    --FourTileTextColor: #756452;
+
+    --EightTileBackgroundColor: #F3B27A;
+    --EightTileTextColor: #FFFFFF;
+
+    --MainFont: Helvetica, Arial, sans-serif;
+
+
+    background-color: var(--PageBackgroundColor);
+}
+
+html {
+    box-sizing: border-box;
+    font-size: 100%;
+}
+
+*, *:before, *:after {
+    box-sizing: inherit;
+}
